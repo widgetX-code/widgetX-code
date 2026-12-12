@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/widgetx-logo.png" width="110" alt="WidgetX Logo" />
+<img src="widgetx-logo.png" width="110" alt="WidgetX Logo" />
 
 # W I D G E T X
 
@@ -107,7 +107,7 @@ Making complex technology effortless to use.
 
 <div align="center">
 
-<a href="https://widgetx.adarshgupta.online">
+<a href="https://widgetx.in">
 <img src="https://img.shields.io/badge/OFFICIAL_WEBSITE-WidgetX-18DCCB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B172A" />
 </a>
 
