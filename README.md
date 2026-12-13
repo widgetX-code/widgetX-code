@@ -1,7 +1,6 @@
-
 <div align="center">
 
-<img src="widgetx-logo.png" width="110" alt="WidgetX Logo" />
+<img src="widgetx-logo.png" width="115" alt="WidgetX Logo" />
 
 # W I D G E T X
 
@@ -9,21 +8,21 @@
 
 **Fast · Intuitive · Secure**
 
-Building modern mobile, web and desktop utilities for seamless digital experiences.
+*Building modern mobile, web, and desktop utilities for seamless digital experiences.*
 
 <br/>
 
 <a href="https://widgetx.adarshgupta.online">
-  <img src="https://img.shields.io/badge/EXPLORE-WIDGETX-18DCCB?style=for-the-badge&labelColor=0B172A" />
+  <img src="https://img.shields.io/badge/EXPLORE-WIDGETX-18DCCB?style=for-the-badge&labelColor=0B172A" alt="Explore WidgetX" />
 </a>
-<img src="https://img.shields.io/badge/RELEASE-v2.4-20CFAE?style=for-the-badge&labelColor=0B172A" />
+<img src="https://img.shields.io/badge/RELEASE-v2.4-20CFAE?style=for-the-badge&labelColor=0B172A" alt="Release v2.4" />
 
 <br/><br/>
 
-[ABOUT](#-about-widgetx) ◆
-[PLATFORMS](#-our-platforms) ◆
-[PRODUCTS](#-featured-products) ◆
-[PRINCIPLES](#-our-principles)
+[ABOUT](#-about-widgetx) &nbsp;◆&nbsp;
+[PLATFORMS](#-our-platforms) &nbsp;◆&nbsp;
+[PRINCIPLES](#-our-principles) &nbsp;◆&nbsp;
+[CONNECT](#-connect-with-widgetx)
 
 </div>
 
@@ -31,98 +30,79 @@ Building modern mobile, web and desktop utilities for seamless digital experienc
 
 ## ◈ About WidgetX
 
-**WidgetX** is a technology initiative focused on building innovative, intuitive and reliable digital products.
+**WidgetX** is a technology initiative dedicated to engineering reliable, high-utility digital products. We bridge modern software architecture with thoughtful UI/UX design to deliver frictionless experiences across every screen.
 
-We combine modern engineering, thoughtful UI/UX and practical functionality to create seamless experiences across multiple platforms.
+> *"Powerful technology. Simple experiences. Limitless possibilities."*
 
-> Powerful technology. Simple experiences. Limitless possibilities.
+---
 
 ## ⌘ Our Platforms
 
 <div align="center">
 
 | ANDROID | WEB | iOS | macOS | LINUX |
-|:---:|:---:|:---:|:---:|:---:|
-| Mobile | Browser | Apple | Desktop | Open Source |
+| :---: | :---: | :---: | :---: | :---: |
+| **Mobile** | **Browser** | **Apple** | **Desktop** | **Open Source** |
+| Native & Fluid | Cloud-Ready | Ecosystem Sync | High-Efficiency | Lightweight |
 
 </div>
 
-Building a connected ecosystem of applications and utilities with a focus on:
+<br/>
 
-- Cross-platform compatibility
-- Clean and intuitive interfaces
-- Performance and reliability
-- Security-focused development
-- Modern user experiences
+We focus on building a connected ecosystem defined by:
+* **Cross-Platform Parity** — Consistent workflows regardless of your operating system.
+* **Intuitive Interfaces** — Clean, distraction-free layouts built for immediate usability.
+* **Optimized Performance** — Lightweight footprints with rapid execution speeds.
+* **Privacy by Design** — Security-first architecture that respects user data.
 
-## ✦ Featured Products
-
-<table>
-<tr>
-<td width="70" align="center">
-<img src="https://img.shields.io/badge/TF-18DCCB?style=for-the-badge&labelColor=10243A" />
-</td>
-<td>
-<strong>TrackFlow</strong><br/>
-<sub>HEALTH & TELEMETRY</sub><br/>
-A featured product in the WidgetX ecosystem.
-</td>
-</tr>
-</table>
+---
 
 ## ⚡ Our Principles
 
 <table>
-<tr>
-<td width="50%">
-
-### ◈ Innovation
-Building meaningful solutions with modern technology.
-
-</td>
-<td width="50%">
-
-### ⚡ Performance
-Fast, responsive and efficient experiences.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ◉ Security
-Trust, privacy and reliability by design.
-
-</td>
-<td width="50%">
-
-### ⟡ Simplicity
-Making complex technology effortless to use.
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ Innovation</h3>
+      <p>Solving everyday digital friction with forward-thinking engineering and modern toolsets.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Performance</h3>
+      <p>Delivering snappy, responsive, and resource-efficient applications built for speed.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◉ Security</h3>
+      <p>Prioritizing trust, data integrity, and rock-solid reliability from the ground up.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⟡ Simplicity</h3>
+      <p>Distilling complex technical capabilities into clean, effortless user experiences.</p>
+    </td>
+  </tr>
 </table>
+
+---
 
 ## 🌐 Connect With WidgetX
 
 <div align="center">
 
-<a href="https://widgetx.in">
-<img src="https://img.shields.io/badge/OFFICIAL_WEBSITE-WidgetX-18DCCB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B172A" />
+<a href="https://widgetx.adarshgupta.online">
+  <img src="https://img.shields.io/badge/OFFICIAL_WEBSITE-widgetx.adarshgupta.online-18DCCB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B172A" alt="Official Website" />
 </a>
 
 <br/><br/>
 
 **Explore. Build. Innovate.**
 
-### WIDGETX
-
+### W I D G E T X
 <sub>Building what's next.</sub>
 
-</div>
+<br/>
 
 ---
 
-<div align="center">
-<sub>© WidgetX · Innovative Solutions. Seamless Experiences.</sub>
+<sub>© 2026 WidgetX · Innovative Solutions. Seamless Experiences.</sub>
+
 </div>
